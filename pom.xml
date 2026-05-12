@@ -9,7 +9,7 @@
     <relativePath/> <!-- lookup parent from repository -->
   </parent>
 	<groupId>com.psd</groupId>
-  	<artifactId>AutoDeploymentSpringbootTest3Application</artifactId>
+  	<artifactId>demoapp</artifactId>
   	<version>0.0.1-SNAPSHOT</version>
   	<name/>
   <description/>
