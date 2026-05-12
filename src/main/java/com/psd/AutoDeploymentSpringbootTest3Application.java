@@ -8,6 +8,7 @@ public class AutoDeploymentSpringbootTest3Application {
 
 	public static void main(String[] args) {
 		SpringApplication.run(AutoDeploymentSpringbootTest3Application.class, args);
+	
 	}
 
 }
